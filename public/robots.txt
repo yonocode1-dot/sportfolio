@@ -1,0 +1,3 @@
+User-agent:*
+Disallow:
+Sitemap: https://www.sportfolio.market/sitemap.xml

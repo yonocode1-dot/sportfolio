@@ -1,0 +1,46 @@
+{
+    "2bd1c688-31c5-443e-ae25-59aa5b6431fb": {
+        "id": "20694cbe-b6e1-466a-9ebc-7a6285af5c33",
+        "name": "REST API",
+        "designId": "5cf59aaa-bf45-4fd5-b9cb-632e38d53598",
+        "pluginId": "2bd1c688-31c5-443e-ae25-59aa5b6431fb",
+        "publicData": {}
+    },
+    "cd33cf33-e29f-4e8c-ac26-b997fe507ce7": {
+        "id": "eb1a0400-c4a4-49d5-9b97-4d5535b63c4f",
+        "name": "Xano",
+        "designId": "5cf59aaa-bf45-4fd5-b9cb-632e38d53598",
+        "pluginId": "cd33cf33-e29f-4e8c-ac26-b997fe507ce7",
+        "publicData": {
+            "domain": "x04f-qodp-sfev.n7e.xano.io",
+            "globalHeaders": [
+                {
+                    "key": "Authorization",
+                    "value": {
+                        "code": "\"Bearer \"+pluginVariables['f5856798-485d-47be-b433-d43d771c64e1']['accessToken']",
+                        "__wwtype": "f"
+                    }
+                }
+            ]
+        }
+    },
+    "f5856798-485d-47be-b433-d43d771c64e1": {
+        "id": "639f8690-ba49-4d55-945e-689cd3be2541",
+        "name": "Xano Auth",
+        "designId": "5cf59aaa-bf45-4fd5-b9cb-632e38d53598",
+        "pluginId": "f5856798-485d-47be-b433-d43d771c64e1",
+        "publicData": {
+            "domain": "x04f-qodp-sfev.n7e.xano.io",
+            "getMeEndpoint": "https://x04f-qodp-sfev.n7e.xano.io/api:IoMfQiqV/auth/me",
+            "loginEndpoint": "https://x04f-qodp-sfev.n7e.xano.io/api:IoMfQiqV/auth/login",
+            "signupEndpoint": "https://x04f-qodp-sfev.n7e.xano.io/api:IoMfQiqV/auth/signup",
+            "socialProviders": {
+                "google-oauth": {
+                    "id": 4,
+                    "api": "https://x04f-qodp-sfev.n7e.xano.io/api:F7s_WMSh",
+                    "name": "google-oauth"
+                }
+            }
+        }
+    }
+}
